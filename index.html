@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>شيعة تجريبي</title>
+    <style>
+        body { background: #0a0f1e; color: white; font-family: system-ui; text-align: center; padding: 20px; }
+        .card { background: #1e293b; padding: 20px; border-radius: 20px; max-width: 400px; margin: auto; }
+        input, button { padding: 10px; margin: 5px; border-radius: 30px; border: none; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>⚔️ شيعة تجريبي</h1>
+        <p>هذا الإصدار لا يحتاج Firebase – اختبره الآن</p>
+        <input type="text" id="name" placeholder="اسمك" value="محمد">
+        <button onclick="saveName()">دخول</button>
+        <h2 id="welcome"></h2>
+    </div>
+    <script>
+        function saveName() {
+            let name = document.getElementById('name').value;
+            document.getElementById('welcome').innerText = 'مرحباً ' + name;
+        }
+    </script>
+</body>
+</html>
